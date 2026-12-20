@@ -1,4 +1,4 @@
-# Beyond the Degree
+# Beyond the Answer
 ## The Value of Education and Human Worth in the Age of AI
 
 **Project type:** Beginner-friendly, data-informed capstone  
