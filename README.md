@@ -19,16 +19,16 @@ Generative AI can help students complete assignments, explain concepts, and solv
 
 This project compares selected educational studies to examine how AI support, assessment conditions, and learner characteristics relate to reported learning outcomes. It then proposes a practical assessment sequence that considers both the submitted work and evidence of student learning.
 
-**Start here:** [Beyond the Answer — Current Research](./Beyond-the-Answer/README.md)
+**Start here:** [Beyond the Answer — Current Research](./Current_Research/README.md)
 
 ### Main components
 
-- [Research Proposal](./Beyond-the-Answer/01_Research_Proposal/Research_Proposal_KR_EN.md)
-- [Literature Review](./Beyond-the-Answer/02_Literature_Review/Literature_Review_KR_EN.md)
-- [Comparative Analysis](./Beyond-the-Answer/03_Comparative_Analysis/Comparative_Analysis_KR_EN.md)
-- [Proposed Assessment Framework](./Beyond-the-Answer/04_Assessment_Framework/Proposed_Assessment_Framework_KR_EN.md)
-- [AI Use Disclosure](./Beyond-the-Answer/AI_USE_DISCLOSURE.md)
-- [References](./Beyond-the-Answer/References/References.md)
+- [Research Proposal](./Current_Research/01_Research_Proposal/Research_Proposal_KR_EN.md)
+- [Literature Review](./Current_Research/02_Literature_Review/Literature_Review_KR_EN.md)
+- [Comparative Analysis](./Current_Research/03_Comparative_Analysis/Comparative_Analysis_KR_EN.md)
+- [Proposed Assessment Framework](./Current_Research/04_Assessment_Framework/Proposed_Assessment_Framework_KR_EN.md)
+- [AI Use Disclosure](./Current_Research/AI_USE_DISCLOSURE.md)
+- [References](./Current_Research/References/References.md)
 
 ---
 
